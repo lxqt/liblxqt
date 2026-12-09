@@ -8,13 +8,16 @@ endif()
 
 include(CMakeFindDependencyMacro)
 
+find_dependency(lxqt2-build-tools @LXQTBT_MINIMUM_VERSION@)
+include(LXQtPreventInSourceBuilds)
+include(LXQtConfigVars)
+include(LXQtCompilerSettings NO_POLICY_SCOPE)
+
 find_dependency(Qt6Widgets @QT_MINIMUM_VERSION@)
 find_dependency(Qt6DBus @QT_MINIMUM_VERSION@)
 find_dependency(Qt6LinguistTools @QT_MINIMUM_VERSION@)
 find_dependency(Qt6Xdg @QTXDG_MINIMUM_VERSION@)
 find_dependency(KF6WindowSystem)
-find_dependency(lxqt2-build-tools @LXQTBT_MINIMUM_VERSION@)
-include(LXQtConfigVars)
 
 
 #  - Set version informations
