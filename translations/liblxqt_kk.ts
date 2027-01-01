@@ -6,7 +6,7 @@
     <message>
         <location filename="../configdialog/lxqtconfigdialog.ui" line="14"/>
         <source>Dialog</source>
-        <translation>Сұхбат</translation>
+        <translation>Диалог</translation>
     </message>
 </context>
 <context>
@@ -14,7 +14,7 @@
     <message>
         <location filename="../lxqtnotification.cpp" line="163"/>
         <source>Notifications Fallback</source>
-        <translation>Хабарландырулардың резервтік нұсқасы</translation>
+        <translation>Қосалқы хабарландыру қызметі</translation>
     </message>
 </context>
 <context>
@@ -22,12 +22,12 @@
     <message>
         <location filename="../lxqtpowermanager.cpp" line="103"/>
         <source>Hibernate</source>
-        <translation>Гибернация</translation>
+        <translation>Гибернациялау</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="110"/>
         <source>Suspend</source>
-        <translation>Күту режимі</translation>
+        <translation>Ұйықтату</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="117"/>
@@ -47,68 +47,68 @@
     <message>
         <location filename="../lxqtpowermanager.cpp" line="144"/>
         <source>LXQt Session Suspend</source>
-        <translation>LXQt сессиясын күту режиміне өткізу</translation>
+        <translation>LXQt сеансын ұйықтату</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="145"/>
         <source>Do you really want to suspend your computer?&lt;p&gt;Suspends the computer into a low power state. System state is not preserved if the power is lost.</source>
-        <translation>Компьютерді шынымен күту режиміне өткізгіңіз келе ме?&lt;p&gt;Компьютерді аз қуат тұтыну күйіне өткізеді. Қуат жоғалса, жүйе күйі сақталмайды.</translation>
+        <translation>Компьютерді ұйықтату керек пе?&lt;p&gt;Компьютер аз қуат тұтынатын күйге өтеді. Қуат үзілсе, жүйе күйі сақталмайды.</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="155"/>
         <source>LXQt Session Hibernate</source>
-        <translation>LXQt сессиясын гибернациялау</translation>
+        <translation>LXQt сеансын гибернациялау</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="156"/>
         <source>Do you really want to hibernate your computer?&lt;p&gt;Hibernates the computer into a low power state. System state is preserved if the power is lost.</source>
-        <translation>Компьютерді шынымен гибернация режиміне өткізгіңіз келе ме?&lt;p&gt;Компьютерді аз қуат тұтыну күйіне өткізеді. Қуат жоғалса, жүйе күйі сақталады.</translation>
+        <translation>Компьютерді гибернациялау керек пе?&lt;p&gt;Компьютер аз қуат тұтынатын күйге өтеді. Қуат үзілсе де, жүйе күйі сақталады.</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="166"/>
         <source>LXQt Session Reboot</source>
-        <translation>LXQt сессиясын қайта жүктеу</translation>
+        <translation>LXQt сеансын қайта жүктеу</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="167"/>
         <source>Do you really want to restart your computer? All unsaved work will be lost...</source>
-        <translation>Компьютерді шынымен қайта жүктегіңіз келе ме? Барлық сақталмаған жұмыстар жоғалады...</translation>
+        <translation>Компьютерді қайта жүктеу керек пе? Сақталмаған жұмыс жоғалады...</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="177"/>
         <source>LXQt Session Shutdown</source>
-        <translation>LXQt сессиясын сөндіру</translation>
+        <translation>LXQt сеансын сөндіру</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="178"/>
         <source>Do you really want to power off your computer? All unsaved work will be lost...</source>
-        <translation>Компьютерді шынымен сөндіргіңіз келе ме? Барлық сақталмаған жұмыстар жоғалады...</translation>
+        <translation>Компьютерді сөндіру керек пе? Сақталмаған жұмыс жоғалады...</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="188"/>
         <source>LXQt Session Logout</source>
-        <translation>LXQt сессиясынан шығу</translation>
+        <translation>LXQt сеансынан шығу</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="189"/>
         <source>Do you really want to logout? All unsaved work will be lost...</source>
-        <translation>Шынымен шыққыңыз келе ме? Барлық сақталмаған жұмыстар жоғалады...</translation>
+        <translation>Сеанстан шығу керек пе? Сақталмаған жұмыс жоғалады...</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="197"/>
         <location filename="../lxqtpowermanager.cpp" line="202"/>
         <source>LXQt Power Manager Error</source>
-        <translation>LXQt қуатты басқарушы қатесі</translation>
+        <translation>LXQt қуатты басқару қызметінің қатесі</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="197"/>
         <source>Hibernate failed.</source>
-        <translation>Гибернация сәтсіз аяқталды.</translation>
+        <translation>Гибернациялау сәтсіз аяқталды.</translation>
     </message>
     <message>
         <location filename="../lxqtpowermanager.cpp" line="202"/>
         <source>Suspend failed.</source>
-        <translation>Күту режиміне өту сәтсіз аяқталды.</translation>
+        <translation>Ұйықтату сәтсіз аяқталды.</translation>
     </message>
 </context>
 <context>
@@ -116,12 +116,12 @@
     <message>
         <location filename="../lxqtscreensaver.cpp" line="187"/>
         <source>Failed to run  &quot;%1&quot;. Ensure you have a locker/screensaver compatible with xdg-screensaver installed and running.</source>
-        <translation>&quot;%1&quot; іске қосу сәтсіз аяқталды. xdg-screensaver бағдарламасымен үйлесімді экран құлыптаушысы немесе экран сақтағышы орнатылғанына және жұмыс істеп тұрғанына көз жеткізіңіз.</translation>
+        <translation>«%1» командасын іске қосу сәтсіз аяқталды. xdg-screensaver бағдарламасымен үйлесімді экран құлыптау құралы немесе экран сақтағышы орнатылып, жұмыс істеп тұрғанын тексеріңіз.</translation>
     </message>
     <message>
         <location filename="../lxqtscreensaver.cpp" line="191"/>
         <source>Failed to run  &quot;%1&quot;. Ensure the specified locker/screensaver is installed and running.</source>
-        <translation>&quot;%1&quot; іске қосу сәтсіз аяқталды. Көрсетілген экран құлыптаушысы немесе экран сақтағышы орнатылғанына және жұмыс істеп тұрғанына көз жеткізіңіз.</translation>
+        <translation>«%1» командасын іске қосу сәтсіз аяқталды. Көрсетілген экран құлыптау құралы немесе экран сақтағышы орнатылып, жұмыс істеп тұрғанын тексеріңіз.</translation>
     </message>
     <message>
         <location filename="../lxqtscreensaver.cpp" line="277"/>
@@ -139,7 +139,7 @@
     <message>
         <location filename="../configdialog/lxqtconfigdialogcmdlineoptions.cpp" line="49"/>
         <source>Choose the page to be shown.</source>
-        <translation>Көрсетілетін бетті таңдаңыз.</translation>
+        <translation>Көрсетілетін бетті таңдау.</translation>
     </message>
 </context>
 <context>
@@ -148,7 +148,7 @@
         <location filename="../lxqtpower/lxqtpowerproviders.cpp" line="92"/>
         <location filename="../lxqtpower/lxqtpowerproviders.cpp" line="142"/>
         <source>Power Manager Error</source>
-        <translation>Қуат менеджерінің қатесі</translation>
+        <translation>Қуатты басқару қызметінің қатесі</translation>
     </message>
     <message>
         <location filename="../lxqtpower/lxqtpowerproviders.cpp" line="93"/>
@@ -160,7 +160,7 @@
         <location filename="../lxqtpower/lxqtpowerproviders.cpp" line="107"/>
         <location filename="../lxqtpower/lxqtpowerproviders.cpp" line="157"/>
         <source>Power Manager Error (D-BUS call)</source>
-        <translation>Қуат менеджерінің қатесі (D-BUS шақыруы)</translation>
+        <translation>Қуатты басқару қызметінің қатесі (D-Bus шақыруы)</translation>
     </message>
 </context>
 </TS>
